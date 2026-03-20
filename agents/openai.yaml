@@ -1,0 +1,5 @@
+interface:
+  display_name: Java & MySQL Performance Review
+  short_description: Diagnose backend performance issues across MySQL, Java, ORM, and API latency.
+  icon: bolt
+  color: '#2563EB'
